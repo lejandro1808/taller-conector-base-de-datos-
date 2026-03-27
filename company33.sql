@@ -1,0 +1,1 @@
+SELECT * FROM company33.usuarios;
